@@ -298,6 +298,17 @@
   },
   {
     "deadline": "2026-12-13",
+    "title": "GenAI for Good Challenge: Cities Edition 2026",
+    "org": "IEEE Humanitarian Technologies with UNDP",
+    "kind": "competition",
+    "amount": "$10,000 to each of 9 finalists, up to $30,000 each for 3 winners",
+    "who": "Teams of 2+ adults, global except OFAC-sanctioned; open-source GenAI for Pristina, Rivne or Skopje",
+    "india": "yes",
+    "link": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+    "checked": "2026-11-29"
+  },
+  {
+    "deadline": "2026-12-13",
     "title": "Recurse Center, Winter 2 2027 batch",
     "org": "Recurse Center",
     "kind": "program",
@@ -306,6 +317,17 @@
     "india": "yes",
     "link": "https://www.recurse.com/apply",
     "checked": "2026-11-26"
+  },
+  {
+    "deadline": "2026-12-14",
+    "title": "Entrepreneurs First Winter 27 AI Infra Bangalore program",
+    "org": "Entrepreneurs First",
+    "kind": "accelerator",
+    "amount": "INR 360,000 equity-free grant, then up to $250,000 per team",
+    "who": "Engineers who built compilers, databases, kernels or inference systems; full time in Bangalore from Feb 2027",
+    "india": "yes",
+    "link": "https://apply.joinef.com/app/winter-27-ai-infra-bangalore/",
+    "checked": "2026-11-29"
   },
   {
     "deadline": "2026-12-15",
@@ -350,6 +372,17 @@
     "india": "yes",
     "link": "https://qnx.devpost.com/",
     "checked": "2026-11-05"
+  },
+  {
+    "deadline": "2026-12-16",
+    "title": "Iliad Fellowship, February 2027",
+    "org": "Iliad",
+    "kind": "fellowship",
+    "amount": "$6,000 USD a month travel-and-housing allowance, full-time mentored research",
+    "who": "PhD students, postdocs or equivalent researchers; in person in London or Bay Area, Feb 1 to Apr 23, 2027",
+    "india": "unclear",
+    "link": "https://www.iliad.ac/apply",
+    "checked": "2026-11-29"
   },
   {
     "deadline": "2026-12-17",
@@ -462,6 +495,17 @@
     "checked": "2026-11-12"
   },
   {
+    "deadline": "2026-12-30",
+    "title": "IoT and AI Inference Design Challenge 2026",
+    "org": "CircuitDigest with DigiKey",
+    "kind": "competition",
+    "amount": "Rs. 7,00,000 pool, Rs. 1,00,000 first, free dev hardware for 60 ideas",
+    "who": "Engineers, students and makers across India; submit a project idea by Dec 30, final project by Mar 15, 2027",
+    "india": "yes",
+    "link": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/",
+    "checked": "2026-11-29"
+  },
+  {
     "deadline": "2026-12-31",
     "title": "Microsoft AI Economy Institute Open Call 4: AI and Jobs",
     "org": "Microsoft Research (AI Economy Institute)",
@@ -471,6 +515,17 @@
     "india": "yes",
     "link": "https://webportalapp.com/sp/login/2027_msr_aiei_open_call_4_portal",
     "checked": "2026-11-26"
+  },
+  {
+    "deadline": "2026-12-31",
+    "title": "Research Software Catalyst Fund: Exploratory Grants",
+    "org": "Research Software Catalyst Fund (Hack Foundation)",
+    "kind": "grant",
+    "amount": "Up to $50,000 for 3 to 6 months of work",
+    "who": "Individuals, teams, institutions or non-profits anywhere; generative AI for research software",
+    "india": "yes",
+    "link": "https://researchsoftwarecatalyst.fund/apply/",
+    "checked": "2026-11-29"
   },
   {
     "deadline": "2026-12-31",
@@ -826,6 +881,28 @@
   },
   {
     "deadline": "rolling",
+    "title": "Internet Freedom Fund",
+    "org": "Open Technology Fund",
+    "kind": "grant",
+    "amount": "$10,000 to $900,000 for up to 24 months (ideal ask $50,000 to $200,000)",
+    "who": "Individuals 18+ or organizations of any nationality building internet freedom tech; not US-sanctioned countries",
+    "india": "yes",
+    "link": "https://apply.opentech.fund/internet-freedom-fund-concept-note/",
+    "checked": "2026-11-29"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Perplexity Research Fellowship",
+    "org": "Perplexity",
+    "kind": "fellowship",
+    "amount": "$180,000 (predoc) or $220,000 (postdoc) annualized, 3 months",
+    "who": "Early-career technical talent or recent PhDs; in person in SF, Palo Alto or NYC; visa support case by case",
+    "india": "unclear",
+    "link": "https://www.perplexity.ai/hub/research/fellowship",
+    "checked": "2026-11-29"
+  },
+  {
+    "deadline": "rolling",
     "title": "Ethereum Foundation Ecosystem Support Program (Wishlist and RFP grants)",
     "org": "Ethereum Foundation",
     "kind": "grant",
@@ -998,17 +1075,6 @@
     "who": "Open source creators whose projects have real-world adoption; location agnostic; 2 to 3 fellows a year",
     "india": "yes",
     "link": "https://sequoiacap.com/oss",
-    "checked": "2026-11-19"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Internet Freedom Fund",
-    "org": "Open Technology Fund",
-    "kind": "grant",
-    "amount": "$10,000 to $900,000 for up to 24 months (ideal ask $50,000 to $200,000)",
-    "who": "Individuals 18+ or organizations of any nationality building internet freedom tech; not US-sanctioned countries",
-    "india": "yes",
-    "link": "https://apply.opentech.fund/internet-freedom-fund-concept-note/",
     "checked": "2026-11-19"
   },
   {

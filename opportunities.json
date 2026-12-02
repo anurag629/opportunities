@@ -1,16 +1,5 @@
 [
   {
-    "deadline": "2026-12-01",
-    "title": "Base Everest Audit Competition",
-    "org": "Base on Immunefi",
-    "kind": "bounty",
-    "amount": "Up to $250,000 USD pool, paid in USDC on Base",
-    "who": "Security researchers 18+ who pass KYC; Rust and Solidity; no Immunefi-restricted countries (list not on page)",
-    "india": "unclear",
-    "link": "https://immunefi.com/audit-competition/audit-comp-base-everest/information/",
-    "checked": "2026-11-23"
-  },
-  {
     "deadline": "2026-12-02",
     "title": "Deltakit Community Fund, 2027 Q1",
     "org": "Unitary Foundation with Riverlane",
@@ -748,6 +737,17 @@
     "checked": "2026-11-05"
   },
   {
+    "deadline": "2027-01-25",
+    "title": "Twilio Voice AI Hackathon",
+    "org": "Twilio (on Devpost)",
+    "kind": "hackathon",
+    "amount": "$30,000 in cash: $7,500 tops each of 2 tracks, 6 x $1,500 mentions",
+    "who": "Anyone of legal age, solo, team or org, online; build a voice AI agent on Twilio. US-sanctioned places, Brazil, Quebec excluded",
+    "india": "yes",
+    "link": "https://twilio.devpost.com/",
+    "checked": "2026-12-02"
+  },
+  {
     "deadline": "2027-01-31",
     "title": "AI Hardware Creative Challenge 2026",
     "org": "Tindie and PCBWay",
@@ -815,6 +815,17 @@
   },
   {
     "deadline": "2027-02-28",
+    "title": "Claude Corps Fellowship, cohort 3",
+    "org": "Anthropic and CodePath",
+    "kind": "fellowship",
+    "amount": "$85,000 salary for 12 months at a US nonprofit, employed by CodePath",
+    "who": "18+ by cohort start, authorized to work in the US without sponsorship, on-site at US host organisations; no degree needed",
+    "india": "no",
+    "link": "https://anthropic.com/claude-corps/fellow",
+    "checked": "2026-12-02"
+  },
+  {
+    "deadline": "2027-02-28",
     "title": "Hack-Nation 8th Global AI Hackathon",
     "org": "Hack-Nation",
     "kind": "hackathon",
@@ -867,6 +878,17 @@
     "india": "yes",
     "link": "https://www.kaggle.com/competitions/squares-in-squares",
     "checked": "2026-10-25"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Neon Open Source Program",
+    "org": "Neon",
+    "kind": "program",
+    "amount": "$200,000+ a year in monthly sponsorships, 6-month terms",
+    "who": "Maintainers of public repos under an OSI-approved license, paid through GitHub Sponsors; no Neon or Postgres needed",
+    "india": "unclear",
+    "link": "https://neon.com/programs/open-source#openSource-form",
+    "checked": "2026-12-02"
   },
   {
     "deadline": "rolling",
@@ -1076,27 +1098,5 @@
     "india": "no",
     "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
     "checked": "2026-11-18"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Neon Open Source Program",
-    "org": "Neon",
-    "kind": "program",
-    "amount": "$200,000+ a year in monthly sponsorships, 6-month terms",
-    "who": "Maintainers of active OSI-licensed public repos with GitHub Sponsors; no Neon or Postgres needed",
-    "india": "unclear",
-    "link": "https://neon.com/programs/open-source#openSource-form",
-    "checked": "2026-11-17"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Claude Corps Fellowship, cohort 3",
-    "org": "Anthropic and CodePath",
-    "kind": "fellowship",
-    "amount": "$85,000 salary plus benefits for 12 months at a US nonprofit",
-    "who": "18+, early career (under two years full-time work), authorized to work in the US without sponsorship, willing to relocate; no degree needed",
-    "india": "no",
-    "link": "https://anthropic.com/claude-corps/fellow",
-    "checked": "2026-11-16"
   }
 ]

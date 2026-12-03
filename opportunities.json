@@ -1,16 +1,5 @@
 [
   {
-    "deadline": "2026-12-02",
-    "title": "Deltakit Community Fund, 2027 Q1",
-    "org": "Unitary Foundation with Riverlane",
-    "kind": "grant",
-    "amount": "Up to $4,000 plus mentorship, no equity",
-    "who": "Contributors to Riverlane's open source Deltakit (quantum error correction). Global except EAR D:1/D:5, OFAC",
-    "india": "yes",
-    "link": "https://forms.gle/VxeJZhtSuRMRjpSaA",
-    "checked": "2026-11-24"
-  },
-  {
     "deadline": "2026-12-03",
     "title": "Geologic Enhanced Mapping System (GEMS) Prize Challenge",
     "org": "U.S. Department of Energy (run by DrivenData)",
@@ -53,6 +42,17 @@
     "india": "unclear",
     "link": "https://tally.so/r/Xx6xqO",
     "checked": "2026-11-30"
+  },
+  {
+    "deadline": "2026-12-06",
+    "title": "D-Prize Global Competition 2026",
+    "org": "D-Prize",
+    "kind": "grant",
+    "amount": "Up to $20,000 to launch a three-month poverty-fighting pilot",
+    "who": "Anyone 18+ starting a new venture to distribute a proven poverty intervention in a developing country they will live and work in",
+    "india": "yes",
+    "link": "https://www.d-prize.org/",
+    "checked": "2026-12-03"
   },
   {
     "deadline": "2026-12-06",
@@ -250,7 +250,7 @@
     "who": "Informal teams of 2+ adults, global except OFAC-sanctioned; open-source GenAI for Pristina, Rivne or Skopje",
     "india": "yes",
     "link": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-03"
   },
   {
     "deadline": "2026-12-13",
@@ -481,7 +481,7 @@
     "who": "University or research institute researchers worldwide; PIs need a PhD or equivalent; up to 2 PIs",
     "india": "yes",
     "link": "https://webportalapp.com/sp/login/2027_msr_aiei_open_call_4_portal",
-    "checked": "2026-12-01"
+    "checked": "2026-12-03"
   },
   {
     "deadline": "2026-12-31",
@@ -492,7 +492,7 @@
     "who": "Individuals, informal teams, institutions or non-profits anywhere (not companies); AI-assisted research software",
     "india": "yes",
     "link": "https://researchsoftwarecatalyst.fund/apply/",
-    "checked": "2026-12-01"
+    "checked": "2026-12-03"
   },
   {
     "deadline": "2026-12-31",
@@ -881,6 +881,39 @@
   },
   {
     "deadline": "rolling",
+    "title": "Z Fellows",
+    "org": "Z Fellows",
+    "kind": "fellowship",
+    "amount": "Optional $10,000 investment at a $1B cap, one-week program",
+    "who": "Anyone building, solo or with co-founders, no company needed; based anywhere, mostly virtual with the last day in SF or NYC",
+    "india": "yes",
+    "link": "https://www.zfellows.com/",
+    "checked": "2026-12-03"
+  },
+  {
+    "deadline": "rolling",
+    "title": "GitHub Secure Open Source Fund",
+    "org": "GitHub",
+    "kind": "grant",
+    "amount": "$10,000 per project, paid in three parts, plus security training",
+    "who": "Maintainers 18+ of a licensed open source project with traction, solo or a team of two, in a GitHub Sponsors region",
+    "india": "yes",
+    "link": "https://github.com/open-source/github-secure-open-source-fund",
+    "checked": "2026-12-03"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Sequoia Open Source Fellowship",
+    "org": "Sequoia Capital",
+    "kind": "fellowship",
+    "amount": "Living expenses covered for 6 to 12 months, no equity",
+    "who": "Open source creators whose projects have real-world adoption; location agnostic; 2 to 3 fellows a year",
+    "india": "yes",
+    "link": "https://sequoiacap.com/oss",
+    "checked": "2026-12-03"
+  },
+  {
+    "deadline": "rolling",
     "title": "Neon Open Source Program",
     "org": "Neon",
     "kind": "program",
@@ -1024,28 +1057,6 @@
   },
   {
     "deadline": "rolling",
-    "title": "Z Fellows",
-    "org": "Z Fellows",
-    "kind": "fellowship",
-    "amount": "Optional $10,000 investment at a $1B cap, one-week program",
-    "who": "Anyone building, solo or with co-founders, no company needed; based anywhere, mostly virtual with the last day in SF or NYC",
-    "india": "yes",
-    "link": "https://www.zfellows.com/",
-    "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
-    "title": "GitHub Secure Open Source Fund",
-    "org": "GitHub",
-    "kind": "grant",
-    "amount": "$10,000 per project, paid in three parts, plus security training",
-    "who": "Maintainers 18+ of a licensed open source project with traction, solo or a team of two, in a GitHub Sponsors region",
-    "india": "yes",
-    "link": "https://github.com/open-source/github-secure-open-source-fund",
-    "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
     "title": "FLOSS/fund",
     "org": "Zerodha",
     "kind": "grant",
@@ -1076,17 +1087,6 @@
     "india": "no",
     "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
     "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Sequoia Open Source Fellowship",
-    "org": "Sequoia Capital",
-    "kind": "fellowship",
-    "amount": "Living expenses covered for 6 to 12 months, no equity",
-    "who": "Open source creators whose projects have real-world adoption; location agnostic; 2 to 3 fellows a year",
-    "india": "yes",
-    "link": "https://sequoiacap.com/oss",
-    "checked": "2026-11-19"
   },
   {
     "deadline": "rolling",

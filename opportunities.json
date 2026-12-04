@@ -1,16 +1,5 @@
 [
   {
-    "deadline": "2026-12-03",
-    "title": "Geologic Enhanced Mapping System (GEMS) Prize Challenge",
-    "org": "U.S. Department of Energy (run by DrivenData)",
-    "kind": "competition",
-    "amount": "$300,000 in prizes, $100,000 first place in the final round",
-    "who": "Institutions, companies, nonprofits and individuals based in the United States; build an ML model that finds hidden geologic faults",
-    "india": "no",
-    "link": "https://www.drivendata.org/competitions/306/competition-doe-gems/",
-    "checked": "2026-11-10"
-  },
-  {
     "deadline": "2026-12-04",
     "title": "Kiroween 2026",
     "org": "Kiro",
@@ -196,6 +185,17 @@
     "india": "yes",
     "link": "https://relate.devpost.com/",
     "checked": "2026-11-15"
+  },
+  {
+    "deadline": "2026-12-11",
+    "title": "Thrive Capital Summer Fellowship 2027",
+    "org": "Thrive Capital",
+    "kind": "fellowship",
+    "amount": "Paid internship annualized at $100,000, plus a $40,000 education stipend",
+    "who": "Current college students with US work authorization; based in New York or San Francisco",
+    "india": "no",
+    "link": "https://fellows.thrivecap.com/",
+    "checked": "2026-12-04"
   },
   {
     "deadline": "2026-12-12",
@@ -616,6 +616,17 @@
     "checked": "2026-10-31"
   },
   {
+    "deadline": "2027-01-06",
+    "title": "OpenAI Foundation Fellowship, first cohort",
+    "org": "OpenAI Foundation",
+    "kind": "fellowship",
+    "amount": "Paid, full-time 2-year role at a host nonprofit; pay set by the host",
+    "who": "Engineers with 2+ years of technical experience; placed with nonprofits by work authorization (no visas)",
+    "india": "yes",
+    "link": "https://fellowship.sites.openaifoundation.org/apply",
+    "checked": "2026-12-04"
+  },
+  {
     "deadline": "2027-01-10",
     "title": "HACK 6.0 (NIT Hamirpur)",
     "org": "CSEC, Department of CSE, NIT Hamirpur",
@@ -881,6 +892,39 @@
   },
   {
     "deadline": "rolling",
+    "title": "Anthropic Fellows Program, ML Systems and Reinforcement Learning",
+    "org": "Anthropic",
+    "kind": "fellowship",
+    "amount": "4,615 USD a week stipend plus about $15k a month for compute, 4 months full-time",
+    "who": "Python-fluent, any experience level; must have US, UK or Canada work authorization and be there, no visas",
+    "india": "no",
+    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+    "checked": "2026-12-04"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+    "org": "Anthropic",
+    "kind": "fellowship",
+    "amount": "$4,615 a week (or GBP 3,440) plus compute, 4 months full-time",
+    "who": "Python-fluent researchers with work rights in the US, UK or Canada, based there; no visas. Next cohort Jan 2027",
+    "india": "no",
+    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+    "checked": "2026-12-04"
+  },
+  {
+    "deadline": "rolling",
+    "title": "FOSS United Grants (projects, events, fellowships)",
+    "org": "FOSS United Foundation",
+    "kind": "grant",
+    "amount": "Recent grants from INR 50,000 (events) to INR 8,00,000 (projects)",
+    "who": "FOSS creators, maintainers, projects and events in India; fellowships for developers, students, organizers",
+    "india": "yes",
+    "link": "https://fossunited.org/grants/apply/new",
+    "checked": "2026-12-04"
+  },
+  {
+    "deadline": "rolling",
     "title": "Z Fellows",
     "org": "Z Fellows",
     "kind": "fellowship",
@@ -1076,27 +1120,5 @@
     "india": "unclear",
     "link": "https://av20jp3z.paperform.co/?fund=Transformative%20AI%20Fund",
     "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Anthropic Fellows Program, ML Systems and Reinforcement Learning",
-    "org": "Anthropic",
-    "kind": "fellowship",
-    "amount": "4,615 USD a week stipend plus about $15k a month for compute, 4 months full-time",
-    "who": "Python-fluent, any experience level; must have US, UK or Canada work authorization and be there, no visas",
-    "india": "no",
-    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-    "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
-    "org": "Anthropic",
-    "kind": "fellowship",
-    "amount": "$4,615 a week (or GBP 3,440) plus compute, 4 months full-time",
-    "who": "Python-fluent researchers with work rights in the US, UK or Canada, based there; no visas. Next cohort Jan 2027",
-    "india": "no",
-    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-    "checked": "2026-11-18"
   }
 ]

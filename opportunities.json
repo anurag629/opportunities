@@ -1,16 +1,5 @@
 [
   {
-    "deadline": "2026-12-04",
-    "title": "Kiroween 2026",
-    "org": "Kiro",
-    "kind": "hackathon",
-    "amount": "$100,000 in cash",
-    "who": "Anyone above the age of majority, online; Halloween-themed build with Kiro",
-    "india": "yes",
-    "link": "https://kiroween.devpost.com/",
-    "checked": "2026-11-01"
-  },
-  {
     "deadline": "2026-12-06",
     "title": "ARENA 10.0: Alignment Research Engineer Accelerator, spring 2027",
     "org": "ARENA (at LISA, London)",
@@ -275,6 +264,17 @@
     "checked": "2026-11-29"
   },
   {
+    "deadline": "2026-12-14",
+    "title": "Interledger NextGen Higher Education Grant 2026",
+    "org": "Interledger Foundation",
+    "kind": "grant",
+    "amount": "Up to USD $50,000 for a project of up to 12 months",
+    "who": "Universities and higher education institutions; projects on Open Payments or digital financial inclusion",
+    "india": "unclear",
+    "link": "https://submit.interledger.org/submit/366290/2026-interledger-nextgen-higher-education-call-for-lois/eligibility",
+    "checked": "2026-12-05"
+  },
+  {
     "deadline": "2026-12-15",
     "title": "Fast Grants for AI and Health",
     "org": "Biswas Family Foundation",
@@ -451,6 +451,17 @@
     "checked": "2026-11-12"
   },
   {
+    "deadline": "2026-12-29",
+    "title": "Prezenti Season 3 Frontier grants for Celo builders",
+    "org": "Prezenti (Celo ecosystem)",
+    "kind": "grant",
+    "amount": "Frontier grants for AI/agent infra on Celo; pool mostly allocated",
+    "who": "Teams with a working Celo mainnet deployment of AI or agent-economy infrastructure; KYC required (Prezenti is a Canadian entity)",
+    "india": "unclear",
+    "link": "https://frontier.prezenti.xyz/",
+    "checked": "2026-12-05"
+  },
+  {
     "deadline": "2026-12-30",
     "title": "IoT and AI Inference Design Challenge 2026",
     "org": "CircuitDigest with DigiKey",
@@ -493,6 +504,17 @@
     "india": "yes",
     "link": "https://researchsoftwarecatalyst.fund/apply/",
     "checked": "2026-12-03"
+  },
+  {
+    "deadline": "2026-12-31",
+    "title": "Stellar Academic Research Grants, December round",
+    "org": "Stellar Development Foundation",
+    "kind": "grant",
+    "amount": "Budget up to $150,000, paid to the institution",
+    "who": "Researchers with PI status at a degree-granting research or higher-education institution; students, consultants and companies not eligible",
+    "india": "unclear",
+    "link": "https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form",
+    "checked": "2026-12-05"
   },
   {
     "deadline": "2026-12-31",
@@ -770,6 +792,17 @@
     "checked": "2026-11-08"
   },
   {
+    "deadline": "2027-01-31",
+    "title": "Corrigibility Research Fund",
+    "org": "Lightcone Infrastructure (via Lightcone Commons)",
+    "kind": "grant",
+    "amount": "Typical grants $5k to $35k",
+    "who": "AI corrigibility researchers; proposals are public on Lightcone Commons and must mention corrigibility",
+    "india": "unclear",
+    "link": "https://www.lightconecommons.com/",
+    "checked": "2026-12-05"
+  },
+  {
     "deadline": "2027-02-01",
     "title": "Build with AI: PICO Space Program",
     "org": "XR Bootcamp with PICO (on Devpost)",
@@ -889,6 +922,28 @@
     "india": "yes",
     "link": "https://www.kaggle.com/competitions/squares-in-squares",
     "checked": "2026-10-25"
+  },
+  {
+    "deadline": "rolling",
+    "title": "FLOSS/fund",
+    "org": "Zerodha",
+    "kind": "grant",
+    "amount": "$10,000 to $100,000 a year per project",
+    "who": "Existing, widely used free and open source projects, run by individuals or groups anywhere; reviewed quarterly",
+    "india": "yes",
+    "link": "https://floss.fund/",
+    "checked": "2026-12-05"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Transformative AI Fund",
+    "org": "EA Funds",
+    "kind": "grant",
+    "amount": "Typically $10k to $150k, rarely over $300k",
+    "who": "Individuals and new or existing organizations working to reduce catastrophic risks from advanced AI",
+    "india": "unclear",
+    "link": "https://av20jp3z.paperform.co/?fund=Transformative%20AI%20Fund",
+    "checked": "2026-12-05"
   },
   {
     "deadline": "rolling",
@@ -1098,27 +1153,5 @@
     "india": "yes",
     "link": "https://openai.com/form/researcher-access-program/",
     "checked": "2026-11-22"
-  },
-  {
-    "deadline": "rolling",
-    "title": "FLOSS/fund",
-    "org": "Zerodha",
-    "kind": "grant",
-    "amount": "$10,000 to $100,000 a year per project",
-    "who": "Existing, widely used free and open source projects, run by individuals or groups anywhere; reviewed quarterly",
-    "india": "yes",
-    "link": "https://floss.fund/",
-    "checked": "2026-11-20"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Transformative AI Fund",
-    "org": "EA Funds",
-    "kind": "grant",
-    "amount": "Typically $10k to $150k, rarely over $300k",
-    "who": "Individuals and new or existing organizations working to reduce catastrophic risks from advanced AI",
-    "india": "unclear",
-    "link": "https://av20jp3z.paperform.co/?fund=Transformative%20AI%20Fund",
-    "checked": "2026-11-20"
   }
 ]

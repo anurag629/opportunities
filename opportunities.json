@@ -364,6 +364,17 @@
   },
   {
     "deadline": "2026-12-18",
+    "title": "AIM Safety Fellowship, Cohort 1",
+    "org": "AIM Intelligence",
+    "kind": "fellowship",
+    "amount": "No stipend listed; conference fees and a travel grant if your paper is accepted",
+    "who": "Undergraduates to industry engineers; Seoul office preferred, fully remote possible; starts February 1, 2027",
+    "india": "unclear",
+    "link": "https://aim-fellowship-website.vercel.app/apply",
+    "checked": "2026-12-06"
+  },
+  {
+    "deadline": "2026-12-18",
     "title": "Global Citizen Prize: Cisco Youth Leadership Award 2027",
     "org": "Global Citizen and Cisco",
     "kind": "competition",
@@ -426,7 +437,7 @@
     "who": "Individuals of age of majority, teams and organizations, online; build a Forge app on Jira, Confluence, Bitbucket or Rovo",
     "india": "yes",
     "link": "https://codegeist2026.devpost.com/",
-    "checked": "2026-10-28"
+    "checked": "2026-12-06"
   },
   {
     "deadline": "2026-12-24",
@@ -492,7 +503,7 @@
     "who": "University or research institute researchers worldwide; PIs need a PhD or equivalent; up to 2 PIs",
     "india": "yes",
     "link": "https://webportalapp.com/sp/login/2027_msr_aiei_open_call_4_portal",
-    "checked": "2026-12-03"
+    "checked": "2026-12-06"
   },
   {
     "deadline": "2026-12-31",
@@ -617,6 +628,17 @@
   },
   {
     "deadline": "2027-01-06",
+    "title": "Changemakers for Responsible Tech & AI 2027",
+    "org": "ChangemakerXchange, supported by SAP",
+    "kind": "program",
+    "amount": "EUR 1,200 stipend each, plus an in-person regional summit (May to July 2027)",
+    "who": "Changemakers aged 18 to 35 (some flexibility) living, working and making an impact in an eligible country; up to 15 per cohort",
+    "india": "yes",
+    "link": "https://cxcforms.typeform.com/to/YAdTwV5v",
+    "checked": "2026-12-06"
+  },
+  {
+    "deadline": "2027-01-06",
     "title": "NFL Big Data Bowl 2027",
     "org": "National Football League (Kaggle)",
     "kind": "competition",
@@ -643,10 +665,10 @@
     "org": "OpenAI Foundation",
     "kind": "fellowship",
     "amount": "Paid, full-time 2-year role at a host nonprofit; pay set by the host",
-    "who": "Engineers with 2+ years of technical experience; placed with nonprofits by work authorization (no visas)",
+    "who": "Software engineers with applied AI skills and 2+ years' experience; nonprofit placements in 20 countries, no visas",
     "india": "yes",
     "link": "https://fellowship.sites.openaifoundation.org/apply",
-    "checked": "2026-12-04"
+    "checked": "2026-12-06"
   },
   {
     "deadline": "2027-01-10",
@@ -778,7 +800,7 @@
     "who": "Anyone of legal age, solo, team or org, online; build a voice AI agent on Twilio. US-sanctioned places, Brazil, Quebec excluded",
     "india": "yes",
     "link": "https://twilio.devpost.com/",
-    "checked": "2026-12-02"
+    "checked": "2026-12-06"
   },
   {
     "deadline": "2027-01-31",
@@ -922,6 +944,17 @@
     "india": "yes",
     "link": "https://www.kaggle.com/competitions/squares-in-squares",
     "checked": "2026-10-25"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Codex Open Source Fund",
+    "org": "OpenAI",
+    "kind": "grant",
+    "amount": "Up to $25,000 in API credits per project (a $1 million fund), not cash",
+    "who": "Open source projects that will use Codex CLI and OpenAI models; the form asks for the project and its GitHub repository",
+    "india": "unclear",
+    "link": "https://openai.com/form/codex-open-source-fund/",
+    "checked": "2026-12-06"
   },
   {
     "deadline": "rolling",

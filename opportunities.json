@@ -1,71 +1,5 @@
 [
   {
-    "deadline": "2026-12-07",
-    "title": "Clojurists Together 2027 Annual Funding",
-    "org": "Clojurists Together",
-    "kind": "grant",
-    "amount": "$18,000: twelve $1,500 monthly stipends, 5 developers ($90,000 total)",
-    "who": "Open source Clojure developers; past grantees must re-apply",
-    "india": "unclear",
-    "link": "https://forms.gle/6kbiJTms2c2J97J3A",
-    "checked": "2026-11-28"
-  },
-  {
-    "deadline": "2026-12-07",
-    "title": "Deck the Pixels",
-    "org": "Google, with Adobe",
-    "kind": "competition",
-    "amount": "$25,000 in prizes, $8,000 first place",
-    "who": "Adults, online, no coding; ugly sweater and card made with Nano Banana in Photoshop. Italy, Brazil, China, others excluded",
-    "india": "yes",
-    "link": "https://deckthepixels.devpost.com/",
-    "checked": "2026-11-13"
-  },
-  {
-    "deadline": "2026-12-07",
-    "title": "Enveda CASMI 2026: Molecule ID From Mass Spectra",
-    "org": "Enveda Therapeutics (Kaggle)",
-    "kind": "competition",
-    "amount": "$50,000 in prizes, $16,000 first place",
-    "who": "Anyone 18+ on Kaggle, solo or team; predict natural product structures from mass spectra. Final submission Dec 14",
-    "india": "yes",
-    "link": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-    "checked": "2026-10-22"
-  },
-  {
-    "deadline": "2026-12-07",
-    "title": "Kotlin Multiplatform Contest 2027",
-    "org": "Kotlin Foundation",
-    "kind": "competition",
-    "amount": "3 trips to KotlinConf 2027 in Krakow (flight, hotel, ticket; about $3,000 each)",
-    "who": "Students 18+ (enrolled now or in the last 12 months); one Kotlin Multiplatform project on 2+ platforms, via GitHub",
-    "india": "yes",
-    "link": "https://kotlinconf.com/contest/",
-    "checked": "2026-11-07"
-  },
-  {
-    "deadline": "2026-12-07",
-    "title": "Learn AR with SPECS, Round 2",
-    "org": "Snap Inc. (Devpost)",
-    "kind": "hackathon",
-    "amount": "$2,500 in cash: $1,250 first, $750 second, $500 third",
-    "who": "Anyone of legal age, online; design an AR app for Snap's SPECS glasses and have a coding agent build it in Lens Studio, no glasses needed",
-    "india": "yes",
-    "link": "https://learn-specs.devpost.com/",
-    "checked": "2026-11-14"
-  },
-  {
-    "deadline": "2026-12-07",
-    "title": "SLAY HACKS 2026",
-    "org": "SLAY HACKS Student Community (on Devpost)",
-    "kind": "hackathon",
-    "amount": "$4,500 cash: $2,000 grand prize, $1,200 second, $800 third, $500 beginner",
-    "who": "Students only, above the age of majority, solo or teams, online; any project with a meaningful use of AI",
-    "india": "yes",
-    "link": "https://slayy-hacks.devpost.com/",
-    "checked": "2026-11-22"
-  },
-  {
     "deadline": "2026-12-08",
     "title": "Reddit's Game of the Day Hackathon",
     "org": "Reddit",
@@ -173,7 +107,7 @@
     "who": "Informal teams of 2+ adults, global except OFAC-sanctioned; open-source GenAI for Pristina, Rivne or Skopje",
     "india": "yes",
     "link": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
-    "checked": "2026-12-03"
+    "checked": "2026-12-08"
   },
   {
     "deadline": "2026-12-13",
@@ -558,7 +492,7 @@
     "who": "Anyone who builds an AI agent harness for PLE's engineering tasks; Kaggle's eligibility rules could not be read",
     "india": "unclear",
     "link": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
-    "checked": "2026-11-26"
+    "checked": "2026-12-08"
   },
   {
     "deadline": "2027-01-05",
@@ -614,6 +548,17 @@
     "india": "yes",
     "link": "https://fellowship.sites.openaifoundation.org/apply",
     "checked": "2026-12-06"
+  },
+  {
+    "deadline": "2027-01-08",
+    "title": "RJI Professional Innovation Fellowships 2027",
+    "org": "Reynolds Journalism Institute (RJI)",
+    "kind": "fellowship",
+    "amount": "$75,000 stipend (Individual, paid to you); $100,000 for Emerging Technology",
+    "who": "Anyone, anywhere, not only journalists; remote; build a free, open-source tool usable by any US journalist",
+    "india": "yes",
+    "link": "https://rji.submittable.com/submit",
+    "checked": "2026-12-08"
   },
   {
     "deadline": "2027-01-10",
@@ -680,6 +625,17 @@
     "india": "yes",
     "link": "https://sparai.org/",
     "checked": "2026-11-25"
+  },
+  {
+    "deadline": "2027-01-15",
+    "title": "Amplify Your Ideas hackathon",
+    "org": "AWS Builder Center",
+    "kind": "hackathon",
+    "amount": "$100,000 cash + $50,000 AWS credits; $15,000 cash to each of 5 category winners",
+    "who": "Builders 18+ with a builder.aws.com profile, online; a web app built with the new AWS Amplify. Some countries excluded",
+    "india": "unclear",
+    "link": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+    "checked": "2026-12-08"
   },
   {
     "deadline": "2027-01-15",
@@ -900,6 +856,28 @@
     "india": "yes",
     "link": "https://www.kaggle.com/competitions/squares-in-squares",
     "checked": "2026-10-25"
+  },
+  {
+    "deadline": "rolling",
+    "title": "Emergent Ventures",
+    "org": "Mercatus Center",
+    "kind": "grant",
+    "amount": "Grants, size not stated; a tranche for India-focused projects",
+    "who": "Anyone 13+ anywhere with a scalable, zero-to-one idea",
+    "india": "yes",
+    "link": "https://mercatus.tfaforms.net/5099527",
+    "checked": "2026-12-08"
+  },
+  {
+    "deadline": "rolling",
+    "title": "OpenAI Cybersecurity Grant Program",
+    "org": "OpenAI",
+    "kind": "grant",
+    "amount": "$10,000 increments from a $1M fund (API credits, funding or equivalents)",
+    "who": "Anyone building defensive security projects with AI; offensive-security projects not considered",
+    "india": "unclear",
+    "link": "https://openai.com/form/cybersecurity-grant-program/",
+    "checked": "2026-12-08"
   },
   {
     "deadline": "rolling",
@@ -1153,16 +1131,5 @@
     "india": "unclear",
     "link": "https://elevenlabs.io/grants-application",
     "checked": "2026-11-24"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Emergent Ventures",
-    "org": "Mercatus Center",
-    "kind": "grant",
-    "amount": "Grants, size not stated; a tranche for India-focused projects",
-    "who": "Anyone 13+ anywhere with a scalable, zero-to-one idea",
-    "india": "yes",
-    "link": "https://mercatus.tfaforms.net/5099527",
-    "checked": "2026-11-23"
   }
 ]

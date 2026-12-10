@@ -382,7 +382,7 @@
     "who": "University or research institute researchers worldwide; PIs need a PhD or equivalent; up to 2 PIs",
     "india": "yes",
     "link": "https://webportalapp.com/sp/login/2027_msr_aiei_open_call_4_portal",
-    "checked": "2026-12-10"
+    "checked": "2026-12-11"
   },
   {
     "deadline": "2026-12-31",
@@ -638,6 +638,17 @@
     "checked": "2026-11-25"
   },
   {
+    "deadline": "2027-01-14",
+    "title": "Digital Humanism Fellowship 2027-2028 (AI and politics, society, culture)",
+    "org": "IWM Institute for Human Sciences, Vienna",
+    "kind": "fellowship",
+    "amount": "EUR 3,400 a month (postdocs) or EUR 2,750 (PhD students) for 3 months in Vienna",
+    "who": "PhD students or PhDs from the last 4 years, any discipline or country; AI research on politics, society or culture; 4 fellows",
+    "india": "yes",
+    "link": "https://civi.iwm.at/form/app/DH-2027-2028",
+    "checked": "2026-12-11"
+  },
+  {
     "deadline": "2027-01-15",
     "title": "Amplify Your Ideas hackathon",
     "org": "AWS Builder Center",
@@ -756,7 +767,7 @@
     "who": "Anyone 18 or over, students included, no PhD needed; research on digital minds; Cambridge, 17 May to 8 August 2027, remote possible",
     "india": "yes",
     "link": "https://airtable.com/appB2hZBZVdkDjm3N/pag7VKcjNr6Fh3lhC/form",
-    "checked": "2026-12-10"
+    "checked": "2026-12-11"
   },
   {
     "deadline": "2027-01-31",
@@ -892,6 +903,17 @@
   },
   {
     "deadline": "rolling",
+    "title": "Spiral grants for open source AI and bitcoin",
+    "org": "Spiral (Block)",
+    "kind": "grant",
+    "amount": "Typically $100,000 for 12 months",
+    "who": "Open source AI or bitcoin projects and individual contributors worldwide, non-commercial; apply by emailing a proposal",
+    "india": "yes",
+    "link": "https://spiral.xyz/grants/",
+    "checked": "2026-12-11"
+  },
+  {
+    "deadline": "rolling",
     "title": "a16z speedrun SR009",
     "org": "Andreessen Horowitz (a16z)",
     "kind": "accelerator",
@@ -921,17 +943,6 @@
     "who": "Startups under 25 employees with a business email and a monetization plan; no agencies or SMBs. Countries not stated",
     "india": "unclear",
     "link": "https://elevenlabs.io/grants-application",
-    "checked": "2026-12-09"
-  },
-  {
-    "deadline": "rolling",
-    "title": "Spiral grants for open source AI and bitcoin",
-    "org": "Spiral (Block), which now runs the goose grant program",
-    "kind": "grant",
-    "amount": "Typically $100,000 for 12 months",
-    "who": "Open source AI or bitcoin projects and individual contributors worldwide, non-commercial; apply by emailing a proposal",
-    "india": "yes",
-    "link": "https://spiral.xyz/grants/",
     "checked": "2026-12-09"
   },
   {

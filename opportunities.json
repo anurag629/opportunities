@@ -382,7 +382,7 @@
     "who": "University or research institute researchers worldwide; PIs need a PhD or equivalent; up to 2 PIs",
     "india": "yes",
     "link": "https://webportalapp.com/sp/login/2027_msr_aiei_open_call_4_portal",
-    "checked": "2026-12-06"
+    "checked": "2026-12-10"
   },
   {
     "deadline": "2026-12-31",
@@ -738,6 +738,28 @@
   },
   {
     "deadline": "2027-01-31",
+    "title": "Alpha-Omega Seasonal Grants, Q1 2027 season",
+    "org": "Alpha-Omega (Linux Foundation)",
+    "kind": "grant",
+    "amount": "Typically $50,000 to $100,000 for security work on an open source project",
+    "who": "Open source projects under an OSI-approved license, foundations and core ecosystem services; window opens January 1, 2027",
+    "india": "unclear",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSe67DC5VP-a2lr_6dfYX4krX0tifg20VUG5SzZ49J7FsEuk3w/viewform",
+    "checked": "2026-12-10"
+  },
+  {
+    "deadline": "2027-01-31",
+    "title": "Cambridge Digital Minds Fellowship 2027",
+    "org": "Cambridge Digital Minds",
+    "kind": "fellowship",
+    "amount": "GBP 1,000 a week for 12 weeks (GBP 1,400 senior), plus GBP 6,000 relocation",
+    "who": "Anyone 18 or over, students included, no PhD needed; research on digital minds; Cambridge, 17 May to 8 August 2027, remote possible",
+    "india": "yes",
+    "link": "https://airtable.com/appB2hZBZVdkDjm3N/pag7VKcjNr6Fh3lhC/form",
+    "checked": "2026-12-10"
+  },
+  {
+    "deadline": "2027-01-31",
     "title": "Corrigibility Research Fund",
     "org": "Lightcone Infrastructure (via Lightcone Commons)",
     "kind": "grant",
@@ -867,6 +889,28 @@
     "india": "yes",
     "link": "https://www.kaggle.com/competitions/squares-in-squares",
     "checked": "2026-10-25"
+  },
+  {
+    "deadline": "rolling",
+    "title": "a16z speedrun SR009",
+    "org": "Andreessen Horowitz (a16z)",
+    "kind": "accelerator",
+    "amount": "Up to $1M: $500K for 10% on a SAFE, up to $500K more later",
+    "who": "Early founders from anywhere; applications after Nov 1 go to the next residency, SR009, starting late July 2027 in San Francisco",
+    "india": "yes",
+    "link": "https://speedrun.a16z.com/apply",
+    "checked": "2026-12-10"
+  },
+  {
+    "deadline": "rolling",
+    "title": "GraphQL Community Grant Program",
+    "org": "GraphQL Foundation",
+    "kind": "grant",
+    "amount": "$1,000 to $10,000 per application",
+    "who": "Individuals (no companies) who can legally be paid by a US org, for GraphQL community work; reply in 3 to 4 weeks",
+    "india": "yes",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSciopqGoQE2hBhxsb5E6dq12VrD221Zv4dsGWa1nQM35FT1nA/viewform",
+    "checked": "2026-12-10"
   },
   {
     "deadline": "rolling",
@@ -1142,27 +1186,5 @@
     "india": "yes",
     "link": "https://opensats.org/apply",
     "checked": "2026-11-28"
-  },
-  {
-    "deadline": "rolling",
-    "title": "a16z speedrun SR009",
-    "org": "Andreessen Horowitz (a16z)",
-    "kind": "accelerator",
-    "amount": "Up to $1M: $500K for 10% on a SAFE, $500K more later",
-    "who": "Early founders from anywhere; applications after Nov 1 go to the next residency, SR009, starting late July 2027 in San Francisco",
-    "india": "yes",
-    "link": "https://speedrun.a16z.com/apply",
-    "checked": "2026-11-25"
-  },
-  {
-    "deadline": "rolling",
-    "title": "GraphQL Community Grant Program",
-    "org": "GraphQL Foundation",
-    "kind": "grant",
-    "amount": "$1,000 to $10,000 per application",
-    "who": "Individuals (no companies) paid legally by a US org, for work on github.com/graphql projects; reply in 3-4 weeks",
-    "india": "yes",
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSciopqGoQE2hBhxsb5E6dq12VrD221Zv4dsGWa1nQM35FT1nA/viewform",
-    "checked": "2026-11-24"
   }
 ]
